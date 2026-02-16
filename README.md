@@ -26,6 +26,7 @@ For the `findRoutes` option, we display a list of airports and a search function
 ![alt text](image-1.png)
 
 # Contributors
-- Saphal Poudyal  
-- Saurav Tiwari  
+
+- Saurav Tiwari
+- Saphal Poudyal    
 - Abhay Thapa
